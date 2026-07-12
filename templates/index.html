@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager</title>
+</head>
+<body>
+
+<h1>Task Manager</h1>
+
+<ul>
+
+{% for task in tasks %}
+
+<li>
+
+{{ task.title }}
+
+{% if task.completed %}
+
+✔
+
+{% else %}
+
+❌
+
+{% endif %}
+
+</li>
+
+{% endfor %}
+
+</ul>
+
+</body>
+</html>
